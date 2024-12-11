@@ -19,3 +19,9 @@ My mind is changed today. We aren't waiting for 2025 for the resolution. In fact
 This is the foundation that my skills will be built on. This is when I can seriously hone my abilities in Computing, and C Programming. Today marks that change
 
 I will be noting down everything I've learned in this Wiki page. From now, up until the end of the year, I will be documenting my experience. It may technical, or it may just be a creative rant like this one. 
+
+Rules:
+When I start programming, I must have at least one pomodoro time completely dedicated to it
+A writeup must be written documenting what I plan to learn, what I ended up learning, and anything else I notice in my journey
+ChatGPT is permitted, but not relied upon. Majority of thinking power must be done through my own brain. Flex those muscles and dont let the machine carry the weight for you
+This is it. You aren't doing this for anything more than what you are doing right now. Enjoy it. Don't forget to have fun with it :)
